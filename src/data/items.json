@@ -1255,6 +1255,12 @@
     "image": "banhkeo/keo_me.jpg"
   },
   {
+    "name": "Kẹo me đỏ",
+    "unit": "bịch",
+    "price": 5000,
+    "image": "banhkeo/keo_me_do.jpg"
+  },
+  {
     "name": "Kẹo lạc - kẹo dồi",
     "unit": "bịch",
     "price": 10000,
@@ -1265,6 +1271,12 @@
     "unit": "bịch",
     "price": 10000,
     "image": "banhkeo/keo_lac_vung.jpg"
+  },
+  {
+    "name": "Hạt hướng dương",
+    "unit": "bịch",
+    "price": 5000,
+    "image": "banhkeo/hat_huong_duong.jpg"
   },
   {
     "name": "Dầu đậu nành Tường An",
