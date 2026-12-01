@@ -407,7 +407,7 @@ export default function App() {
             © {new Date().getFullYear()} Bản quyền thuộc về Tạp hóa Tuấn Đạt.
           </p>
           <p style={{ marginBottom: 0, fontWeight: "bold", marginTop: "5px" }}>
-            Địa chỉ: Tổ 14, KP. Tam Thanh, P. Quảng Phú, TP. Đà Nẵng - Điện Thoại: 0366.106.978
+            Địa chỉ: Tổ 14, TDP. Tam Thanh, P. Quảng Phú, TP. Đà Nẵng - Điện Thoại: 0366.106.978
           </p>
         </div>
       </footer>
