@@ -1363,6 +1363,12 @@
     "image": "giavi/hat_nem_knorr_lon.jpg"
   },
   {
+    "name": "Hạt nêm Knorr lớn (Tặng 1 gói nhỏ)",
+    "unit": "gói",
+    "price": 32000,
+    "image": "giavi/hat_nem_knorr_lon_tang_1_goi_nho.jpg"
+  },
+  {
     "name": "Mì chính Vedan nhỏ",
     "unit": "gói",
     "price": 7000,
