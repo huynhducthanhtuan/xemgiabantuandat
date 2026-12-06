@@ -931,6 +931,24 @@
     "image": "banhkeo/banh_hop_socola_combo_pie.jpg"
   },
   {
+    "name": "Bánh hộp Varios",
+    "unit": "hộp",
+    "price": 55000,
+    "image": "banhkeo/banh_hop_varios.jpg"
+  },
+  {
+    "name": "Bánh hộp Light",
+    "unit": "hộp",
+    "price": 60000,
+    "image": "banhkeo/banh_hop_light.jpg"
+  },
+  {
+    "name": "Bánh hộp Paris",
+    "unit": "hộp",
+    "price": 60000,
+    "image": "banhkeo/banh_hop_paris.jpg"
+  },
+  {
     "name": "Bánh hộp thiếc Nabati",
     "unit": "hộp",
     "price": 70000,
@@ -1097,6 +1115,12 @@
     "unit": "xách",
     "price": 25000,
     "image": "banhkeo/banh_socola_nice_xach.jpg"
+  },
+  {
+    "name": "Bánh socola Akado",
+    "unit": "xách",
+    "price": 22000,
+    "image": "banhkeo/banh_socola_akado.jpg"
   },
   {
     "name": "Bánh Kita xanh",
@@ -1772,7 +1796,7 @@
   {
     "name": "Bài",
     "unit": "bộ",
-    "price": 7000,
+    "price": 8000,
     "image": "vatdung/bai.jpg"
   },
   {
