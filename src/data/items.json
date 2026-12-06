@@ -1724,7 +1724,7 @@
   {
     "name": "Dao cạo râu màu vàng",
     "unit": "cái",
-    "price": 7000,
+    "price": 8000,
     "image": "vatdung/dao_cao_rau_mau_vang.jpg"
   },
   {
@@ -1861,6 +1861,12 @@
     "unit": "cái",
     "price": 3000,
     "image": "vatdung/mieng_nhac_noi.jpg"
+  },
+  {
+    "name": "Thảm chùi chân",
+    "unit": "cái",
+    "price": 11000,
+    "image": "vatdung/tham_chui_chan.jpg"
   },
   {
     "name": "Ca đựng nước",
