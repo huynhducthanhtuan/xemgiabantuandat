@@ -70,4 +70,10 @@ The workflow builds `README.md` and `.github/CONTRIBUTING.md` with MkDocs, then 
 
 ## 👥 Authors
 
-[Huynh Duc Thanh Tuan](https://github.com/huynhducthanhtuan) & [Nguyen Gia Hien](https://github.com/hiengianguyen)
+[Huynh Duc Thanh Tuan](https://github.com/huynhducthanhtuan)
+
+## 👥 Contributors
+
+<a href="https://github.com/huynhducthanhtuan/xemgiabantuandat/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=huynhducthanhtuan/xemgiabantuandat" />
+</a>
