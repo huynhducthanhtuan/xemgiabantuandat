@@ -628,13 +628,13 @@
   {
     "name": "Gạo Tư Hoảnh đỏ",
     "unit": "bao",
-    "price": 175000,
+    "price": 180000,
     "image": "gao/gao_tu_hoanh_do.jpg"
   },
   {
     "name": "Gạo mùa",
     "unit": "ký",
-    "price": 14000,
+    "price": 14500,
     "image": "gao/gao_mua.jpg"
   },
   {
