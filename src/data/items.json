@@ -604,7 +604,8 @@
   {
     "name": "Thuốc chim xanh frince",
     "unit": "gói",
-    "price": 11000,
+    "price": 13000,
+    "pack": 120000,
     "image": "thuocla/thuoc_chim_xanh_frince.jpg"
   },
   {
