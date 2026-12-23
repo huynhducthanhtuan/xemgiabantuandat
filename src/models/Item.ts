@@ -6,5 +6,6 @@ export type Item = {
   box?: number;
   strip?: number;
   ten?: number;
+  carton?: number;
   image?: string;
 };

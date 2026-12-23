@@ -3,6 +3,8 @@ import { getItemImage } from "./helpers/itemImages";
 import { itemNameMatchesSearch, normalizeItem } from "./helpers/itemHelper";
 import initialItems from "./data/items.json";
 
+const getDisplayUnit = (item: ReturnType<typeof normalizeItem>) => item.unit || "sp";
+
 export default function App() {
   const items = (initialItems as any[]).map(normalizeItem);
   const [searchTerm, setSearchTerm] = useState<string>("");
@@ -88,6 +90,7 @@ export default function App() {
           <div className="item-grid">
             {visibleItems.map((item, index) => {
               const imageUrl = getItemImage(item);
+              const displayUnit = getDisplayUnit(item);
               return (
                 <article key={`${item.name}-${safeCurrentPage}-${index}`} className="item-card">
                   {imageUrl ? (
@@ -96,15 +99,16 @@ export default function App() {
                   <div className="item-card-content">
                     <div className="item-card-title">{item.name}</div>
                     <div className="item-card-meta">
-                      <span>Đơn vị: {item.unit || "sp"}</span>
+                      <span>Đơn vị: {displayUnit}</span>
                       <span>
                         Giá: {item.price.toLocaleString("vi-VN")} đ/
-                        {item.unit || "sp"}
+                        {displayUnit}
                       </span>
                       {item.pack && <span>Lốc: {item.pack.toLocaleString("vi-VN")} đ/lốc</span>}
                       {item.box && <span>Thùng: {item.box.toLocaleString("vi-VN")} đ/thùng</span>}
                       {item.strip && <span>Dây: {item.strip.toLocaleString("vi-VN")} đ/dây</span>}
                       {item.ten && <span>Chục: {item.ten.toLocaleString("vi-VN")} đ/chục</span>}
+                      {item.carton && <span>Cây: {item.carton.toLocaleString("vi-VN")} đ</span>}
                     </div>
                   </div>
                 </article>
@@ -155,6 +159,7 @@ export default function App() {
               {filteredItems.map((item, index) => {
                 const imageUrl = getItemImage(item);
                 const isExpanded = !!expandedMobileRows[index];
+                const displayUnit = getDisplayUnit(item);
 
                 return (
                   <details
@@ -178,7 +183,7 @@ export default function App() {
                       <div className="mobile-summary-side">
                         <span className="mobile-result-price">
                           {item.price.toLocaleString("vi-VN")} đ/
-                          {item.unit || "sp"}
+                          {displayUnit}
                         </span>
                       </div>
                     </summary>
@@ -209,6 +214,14 @@ export default function App() {
                             {item.ten ? item.ten.toLocaleString("vi-VN") + " đ" : "—"}
                           </span>
                         </div>
+                        {item.carton !== undefined && (
+                          <div className="mobile-detail-box">
+                            <span className="mobile-detail-label">Giá Cây</span>
+                            <span className="mobile-detail-value">
+                              {item.carton.toLocaleString("vi-VN")} đ
+                            </span>
+                          </div>
+                        )}
                       </div>
 
                       <button
@@ -240,21 +253,26 @@ export default function App() {
                     <th>Giá thùng</th>
                     <th>Giá dây</th>
                     <th>Giá chục</th>
+                    <th>Giá cây</th>
                     <th>Xem hình</th>
                   </tr>
                 </thead>
                 <tbody>
                   {filteredItems.map((item, index) => {
                     const imageUrl = getItemImage(item);
+                    const displayUnit = getDisplayUnit(item);
                     return (
                       <tr key={index}>
                         <td>{item.name}</td>
-                        <td>{item.unit || "—"}</td>
+                        <td>{displayUnit}</td>
                         <td>{item.price.toLocaleString("vi-VN")}</td>
                         <td>{item.pack ? item.pack?.toLocaleString("vi-VN") : "—"}</td>
                         <td>{item.box ? item.box?.toLocaleString("vi-VN") : "—"}</td>
                         <td>{item.strip ? item.strip?.toLocaleString("vi-VN") : "—"}</td>
                         <td>{item.ten ? item.ten?.toLocaleString("vi-VN") : "—"}</td>
+                        <td>
+                          {item.carton !== undefined ? item.carton.toLocaleString("vi-VN") : "—"}
+                        </td>
                         <td>
                           <button
                             onClick={() => openImagePopup(imageUrl, item.name)}

@@ -34,6 +34,10 @@ export const normalizeItem = (item: any): Item => {
       item.ten !== undefined && item.ten !== null && !isNaN(Number(item.ten))
         ? Number(item.ten)
         : undefined,
+    carton:
+      item.carton !== undefined && item.carton !== null && !isNaN(Number(item.carton))
+        ? Number(item.carton)
+        : undefined,
     image: item.image ? String(item.image) : undefined,
   };
 };

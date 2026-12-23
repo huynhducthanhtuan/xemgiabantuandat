@@ -42,7 +42,7 @@ button {
 }
 
 .app {
-  max-width: 1200px;
+  max-width: 1280px;
   margin: 0 auto;
   padding: 40px 24px 20px;
 }
@@ -186,8 +186,8 @@ button {
   display: grid;
   gap: 16px;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  width: calc(100% + 28px);
-  margin: 0 -14px;
+  width: 100%;
+  margin: 0;
 }
 
 .arrow-button {

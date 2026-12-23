@@ -605,13 +605,14 @@
     "name": "Thuốc chim xanh frince",
     "unit": "gói",
     "price": 13000,
-    "pack": 120000,
+    "carton": 120000,
     "image": "thuocla/thuoc_chim_xanh_frince.jpg"
   },
   {
     "name": "Thuốc Rave",
     "unit": "gói",
     "price": 12000,
+    "carton": 120000,
     "image": "thuocla/thuoc_rave.jpg"
   },
   {
