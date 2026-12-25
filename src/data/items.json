@@ -880,9 +880,15 @@
   },
   {
     "name": "Bánh xách socola Longpie",
-    "unit": "bịch",
+    "unit": "xách",
     "price": 40000,
     "image": "banhkeo/banh_socola_longpie.jpg"
+  },
+  {
+    "name": "Bánh xốp mềm Tràng An Belgi",
+    "unit": "xách",
+    "price": 35000,
+    "image": "banhkeo/banh_xop_mem_trang_an_belgi.jpg"
   },
   {
     "name": "Bánh hộp Calty vàng",
@@ -963,10 +969,16 @@
     "image": "banhkeo/banh_hop_thiec_melody.jpg"
   },
   {
-    "name": "Bánh hộp Cosy vàng",
+    "name": "Bánh hộp Tràng An Belgi",
     "unit": "hộp",
-    "price": 70000,
-    "image": "banhkeo/banh_hop_cosy_vang.jpg"
+    "price": 65000,
+    "image": "banhkeo/banh_hop_trang_an_belgi.jpg"
+  },
+  {
+    "name": "Bánh hộp Cosy",
+    "unit": "hộp",
+    "price": 75000,
+    "image": "banhkeo/banh_hop_cosy.jpg"
   },
   {
     "name": "Bánh hộp Kita",
