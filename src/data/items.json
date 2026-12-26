@@ -580,7 +580,7 @@
   {
     "name": "Thuốc con mèo craven",
     "unit": "gói",
-    "price": 18000,
+    "price": 19000,
     "image": "thuocla/thuoc_con_meo_craven.jpg"
   },
   {
@@ -605,14 +605,14 @@
     "name": "Thuốc chim xanh frince",
     "unit": "gói",
     "price": 13000,
-    "carton": 120000,
+    "carton": 122000,
     "image": "thuocla/thuoc_chim_xanh_frince.jpg"
   },
   {
     "name": "Thuốc Rave",
     "unit": "gói",
-    "price": 12000,
-    "carton": 120000,
+    "price": 13000,
+    "carton": 122000,
     "image": "thuocla/thuoc_rave.jpg"
   },
   {
