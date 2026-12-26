@@ -502,6 +502,12 @@
     "image": "sua/sua_fami_goi.jpg"
   },
   {
+    "name": "Thùng sữa Fami",
+    "unit": "thùng",
+    "price": 150000,
+    "image": "sua/thung_sua_fami.jpg"
+  },
+  {
     "name": "Sữa hạt óc chó Veyo",
     "unit": "hộp",
     "price": 8000,
